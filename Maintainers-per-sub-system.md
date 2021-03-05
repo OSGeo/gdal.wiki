@@ -254,7 +254,7 @@
 
 ### Binding languages
 
-| Short name | Maintainer |
+| Language | Maintainer |
 |-|-|
 | Python | @rouault |
 | Java | @rouault sometimes |
