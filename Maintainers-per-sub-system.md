@@ -251,3 +251,12 @@
 | XLS | ? |
 | XLSX | ? |
 | XPlane | To be removed in 3.3 |
+
+### Binding languages
+
+| Short name | Maintainer |
+|-|-|
+| Python | @rouault |
+| Java | @rouault sometimes |
+| CSharp | ? |
+| Perl | ? |
