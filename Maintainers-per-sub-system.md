@@ -149,7 +149,7 @@
 | USGSDEM | ? |
 | VICAR | @rouault until mid 2021 |
 | VRT | @rouault |
-| WCS | ? (@ajolma) |
+| WCS | (@ajolma) |
 | WEBP | ? |
 | WMS | ? |
 | WMTS | ? |
@@ -259,4 +259,4 @@
 | Python | @rouault |
 | Java | @rouault sometimes |
 | CSharp | ? |
-| Perl | ? |
+| Perl | To be removed in ?, please use Geo::GDAL::FFI |
