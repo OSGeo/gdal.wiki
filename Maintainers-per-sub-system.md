@@ -259,4 +259,4 @@
 | Python | @rouault |
 | Java | @rouault sometimes |
 | CSharp | ? |
-| Perl | To be removed in ?, please use Geo::GDAL::FFI |
+| Perl | To be removed in 3.5, please use Geo::GDAL::FFI |
