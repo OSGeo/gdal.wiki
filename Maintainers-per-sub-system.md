@@ -52,7 +52,7 @@
 | GeoRaster | ? |
 | GFF | ? |
 | GIF | ? |
-| GRASS | ? |
+| GRASS | @metzm, @neteler (mundialis) |
 | GRIB | ? |
 | GSAG, GSBG, GS7BG | ? |
 | GSC | ? |
@@ -195,7 +195,7 @@
 | GPKG | @rouault sometimes |
 | GPSBabel | ? |
 | GPX | ? |
-| GRASS | ? |
+| GRASS | @metzm, @neteler (mundialis) |
 | GTM | Scheduled for removal in 3.5 |
 | HTF | To be removed in 3.3 |
 | IDB | ? |
