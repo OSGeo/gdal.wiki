@@ -207,7 +207,7 @@
 | LIBKML | ? |
 | LVBAG | @yorickdewid  |
 | MAPML | @rouault until end 2021 |
-| MDB | ? |
+| MDB | @nyalldawson |
 | MEM | @rouault |
 | MITAB | ? |
 | MONGODB | Scheduled for removal in 3.5 |
@@ -228,7 +228,7 @@
 | PDS | ? |
 | PG | ? |
 | PGDump | ? |
-| PGEO | ? |
+| PGEO | @nyalldawson |
 | PLScenes | @rouault |
 | REC | Scheduled for removal in 3.5 |
 | S57 | ? |
