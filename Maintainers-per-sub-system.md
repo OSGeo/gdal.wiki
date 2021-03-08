@@ -215,7 +215,7 @@
 | MSSQLSpatial | ? |
 | MVT | ? |
 | MySQL | ? |
-| NAS | @jef-n ? |
+| NAS | @jef-n |
 | NGW | @BishopGIS |
 | NTF | ? |
 | OCI | ? |
