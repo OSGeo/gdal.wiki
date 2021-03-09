@@ -176,8 +176,8 @@
 | CSW | ? |
 | DGN | ? |
 | DODS | Scheduled for removal in 3.5 |
-| DWG | ? |
-| DGNv8 | ? |
+| DWG | @jgrocha |
+| DGNv8 | @jgrocha |
 | DXF | @atlight |
 | EDIGEO | ? |
 | ELASTIC | ? |
