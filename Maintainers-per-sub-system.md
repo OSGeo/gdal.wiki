@@ -49,7 +49,7 @@
 | FITS | @rouault until end 2021 |
 | FujiBAS | Scheduled for removal in 3.5 |
 | GenBIN | ? |
-| GeoRaster | ? |
+| GeoRaster | @fechen123 |
 | GFF | ? |
 | GIF | ? |
 | GRASS | @metzm, @neteler (mundialis) |
@@ -218,7 +218,7 @@
 | NAS | @jef-n |
 | NGW | @BishopGIS |
 | NTF | ? |
-| OCI | ? |
+| OCI | @fechen123 |
 | ODBC | ? |
 | ODS | ? |
 | OGDI | ? |
