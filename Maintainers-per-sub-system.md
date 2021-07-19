@@ -155,6 +155,7 @@
 | WMTS | ? |
 | XPM | ? |
 | XYZ | ? |
+| Zarr | @rouault |
 | ZLIB | ? |
 | ZMap | Scheduled for removal in 3.5 |
 
