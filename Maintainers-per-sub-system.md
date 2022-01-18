@@ -213,7 +213,7 @@
 | MITAB | ? |
 | MONGODB | Scheduled for removal in 3.5 |
 | MONGODBv3 | ? |
-| MSSQLSpatial | ? |
+| MSSQLSpatial | @szekerest |
 | MVT | ? |
 | MySQL | ? |
 | NAS | @jef-n |
@@ -259,5 +259,5 @@
 |-|-|
 | Python | @rouault |
 | Java | @rouault sometimes |
-| CSharp | ? |
+| CSharp | @szekerest |
 | Perl | To be removed in 3.5, please use Geo::GDAL::FFI |
