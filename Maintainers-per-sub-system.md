@@ -129,7 +129,7 @@
 | RDA | @rouault |
 | RDB | ? |
 | RIK | ? |
-| RMF | ? |
+| RMF | @drons or @BishopGIS |
 | ROIPAC | ? |
 | RRASTER | ? |
 | RS2 | ? |
@@ -169,7 +169,7 @@
 | ArcObjects | Scheduled for removal in 3.5 |
 | AVC00 / AVCBIN | ? |
 | BNA | To be removed in 3.3 |
-| CAD | ? |
+| CAD | @BishopGIS |
 | CARTO | ? |
 | CLOUDANT | Scheduled for removal in 3.5 |
 | CouchDB | Scheduled for removal in 3.5 |
@@ -242,7 +242,7 @@
 | SQLite | ? |
 | SUA | To be removed in 3.3 |
 | SVG | ? |
-| SXF | @drons |
+| SXF | @drons or @BishopGIS |
 | TIGER | ? |
 | VDV | ? |
 | VFK | @landam ? |
