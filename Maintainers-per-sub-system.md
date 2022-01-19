@@ -33,7 +33,7 @@
 | DOQ2 | ? |
 | DTED | ? |
 | E00GRID | To be removed in 3.3 |
-| ECW | ? |
+| ECW | @sherro |
 | EEDA | ? |
 | EHdr | ? |
 | EIR | ? |
