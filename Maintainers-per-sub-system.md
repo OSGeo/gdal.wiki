@@ -48,7 +48,7 @@
 | GeoRaster | @fechen123 |
 | GFF | ? |
 | GIF | ? |
-| GRASS | @metzm, @neteler (mundialis) |
+| GRASS | @metzm, @neteler (mundialis), driver moved to https://github.com/OSGeo/gdal-grass |
 | GRIB | ? |
 | GSAG, GSBG, GS7BG | ? |
 | GSC | ? |
@@ -177,7 +177,7 @@
 | GPKG | @rouault sometimes |
 | GPSBabel | ? |
 | GPX | ? |
-| GRASS | @metzm, @neteler (mundialis) |
+| GRASS | @metzm, @neteler (mundialis), driver moved to https://github.com/OSGeo/gdal-grass |
 | HANA | @mrylov |
 | IDB | ? |
 | Idrisi | ? |
